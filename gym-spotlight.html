@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Multi Fitness | Gym Spotlight &amp; Goal Finder</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+    <!-- Sticky Navigation Header -->
+    <header class="site-header">
+        <nav class="navbar container">
+            <a href="index.html" class="brand">
+                <img src="images/logo.jpg" alt="Classic Multi Fitness Gym and Fitness Centre Logo" class="brand-logo" width="44" height="44">
+                <span class="brand-name">Classic Multi Fitness</span>
+            </a>
+            <div class="nav-actions">
+                <button type="button" id="theme-toggle" class="theme-toggle">&#9728;&#65039; Light</button>
+                <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+            </div>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="programs.html" class="nav-link">Programs</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-banner">
+            <div class="container">
+                <p class="hero-punchline">BUILD THE CLASSIC YOU</p>
+                <h1>Classic Multi Fitness Spotlight</h1>
+                <p>5 Years of Pure Grit in Koppalam, Thalassery — No Entry Fees, Open 5:00 AM to 11:00 PM.</p>
+            </div>
+        </section>
+
+        <!-- Larger Banner Showcase -->
+        <section class="section">
+            <div class="container spotlight-wrap">
+                <img src="images/gym-banner.jpg" alt="Classic Multi Fitness full promotional banner showing 5 years of strength, 9 training programs, membership plans, timings 5 AM to 11 PM, and phone 8289866910" class="spotlight-banner-img" width="1024" height="576">
+            </div>
+        </section>
+
+        <!-- Interactive Program & Goal Finder -->
+        <section class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Find Your Ideal Training Goal</h2>
+                <p class="section-subtitle">Pick your main fitness goal below to see which of our 9 programs and plans match you best.</p>
+
+                <div class="cta-group goal-buttons">
+                    <button type="button" class="btn btn-primary goal-btn" data-goal="strength">Build Strength &amp; Muscle</button>
+                    <button type="button" class="btn btn-secondary goal-btn" data-goal="fatloss">Weight Loss &amp; Stamina</button>
+                    <button type="button" class="btn btn-secondary goal-btn" data-goal="wellness">Flexibility &amp; Group Fitness</button>
+                </div>
+
+                <article id="goal-result-card" class="card goal-result-card">
+                    <h3 id="goal-result-title">Build Strength &amp; Muscle</h3>
+                    <p id="goal-result-programs"><strong>Recommended Programs:</strong> Weightlifting, Powerlifting, Bodybuilding, and Weight Gain.</p>
+                    <p id="goal-result-plan"><strong>Suggested Plan:</strong> Annual Plan (&#8377;10,000 / year) or Monthly Plan (&#8377;1,000 / month) — Zero Entry Fees.</p>
+                    <div class="cta-group">
+                        <a href="contact.html" class="btn btn-primary">Send a Query for This Goal</a>
+                        <a href="https://wa.me/918289866910" class="btn btn-secondary">Ask on WhatsApp</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Quick Gym Snapshot -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Gym At A Glance</h2>
+                <div class="card-grid">
+                    <article class="card">
+                        <h3>Established 2021</h3>
+                        <p>5 years of trusted fitness training for ladies, gents, students, and families in Thalassery.</p>
+                    </article>
+                    <article class="card">
+                        <h3>18-Hour Daily Access</h3>
+                        <p>Open 5:00 AM to 11:00 PM (Monday to Saturday) so early risers and late workers both have time. Sunday Holiday.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Easy to Reach</h3>
+                        <p>Located at Koppalam, Thalassery, Kannur, Kerala - 670103.</p>
+                        <a href="https://maps.app.goo.gl/foctRTDLSYHmx8yz6" class="text-link">Open Google Maps</a>
+                    </article>
+                </div>
+                <div class="cta-group">
+                    <a href="index.html" class="btn btn-secondary">&larr; Back to Home</a>
+                    <a href="programs.html" class="btn btn-primary">View All Programs &amp; Fees</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <a href="https://wa.me/918289866910" class="sticky-cta">WhatsApp Us</a>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Classic Multi Fitness Gym &amp; Fitness Centre</h3>
+                <p>Koppalam, Thalassery, Kannur, Kerala - 670103</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs &amp; Plans</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact Details</h3>
+                <p>Phone &amp; WhatsApp: 8289866910</p>
+                <p>Email: aanvidh001@gmail.com</p>
+                <p>Hours: 5:00 AM - 11:00 PM (Sun Holiday)</p>
+            </div>
+        </div>
+        <p class="footer-bottom">&copy; 2026 Classic Multi Fitness Gym &amp; Fitness Centre. Est. 2021.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
